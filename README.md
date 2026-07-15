@@ -1,3 +1,4 @@
+<!-- base_ref regression test: Test #3 — default path (no base_ref) -->
 # claude-skills-demo
 
 Sample repo for testing AutonomyAI Studio "From your repo" skill auto-detection.
